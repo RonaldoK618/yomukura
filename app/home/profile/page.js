@@ -12,7 +12,7 @@ export default function Profile() {
                     <section>
                         <div className=" bg-neutral-900 text-center mb-4 border-amber-50 border p-4 rounded">
                             <div className="flex flex-row items-center justify-center space-x-4 mt-2">
-                                <img src={user.photoURL} className="w-25 justify-self-center border-1 bg-gray-700" />
+                                <img src={user.photoURL} alt="User's Profile Photo" className="w-25 justify-self-center border-1 bg-gray-700" />
                                 <p className="text-lg text-white mt-2 max-w-xs">Username: {user.displayName} </p>
                                 <p className="text-lg text-white mt-2 max-w-xs">Email: {user.email} </p>
                             </div>
@@ -28,7 +28,7 @@ export default function Profile() {
                     <section>
                         <p>You must be logged in to view this page</p>
                         <p className="text-center mt-4">
-                            <a href="/" className="text-blue-500 hover:underline">Go to Login</a>
+                            <Link href="/" className="text-blue-500 hover:underline">Go to Login</Link>
                         </p>
                     </section>
                 )

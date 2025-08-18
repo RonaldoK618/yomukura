@@ -20,7 +20,7 @@ export default function Page() {
                     <section>
                         <p>You must be logged in to view this page</p>
                         <p className="text-center mt-4">
-                            <a href="/" className="text-blue-500 hover:underline">Go to Login</a>
+                            <Link href="/" className="text-blue-500 hover:underline">Go to Login</Link>
                         </p>
                     </section>
                 )
