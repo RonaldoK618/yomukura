@@ -1,5 +1,6 @@
 "use client";
-
+import Image from "next/image";
+import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { fetchSelectedBook, addComment, fetchComments } from "../../../_services/yomukura-services";
 import { useUserAuth } from "../../../_utils/auth-context";
@@ -76,7 +77,7 @@ export default function Page({ params }) {
               <h2 className="text-2xl font-bold py-5 bg-gray-500 text-shadow-black">{book.title}</h2>
               <div className="flex flex-row mb-4">
                 <div className="w-1/4 border-2 p-3 bg-gray-700 h-fit">
-                  <img src={book.image} alt={book.title + " cover"} className="w-50 object-cover mb-2" />
+                  <Image src={book.image} alt={book.title + " cover"} className="w-50 object-cover mb-2" />
                   <p className="text-lg mb-1">Author: {book.author ? book.author : "Unknown"}</p>
                   <p className="text-lg mb-1">ID: {book.id}</p>
                   <p className="text-lg mb-1">Subjects: {book.subjects && book.subjects.length > 0 ? book.subjects.join(", ") : "None"}</p>

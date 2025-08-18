@@ -1,5 +1,5 @@
-"use client";
-import { useState, useEffect } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { useUserAuth } from "../../_utils/auth-context";
 
 export default function Profile() {
@@ -12,7 +12,7 @@ export default function Profile() {
                     <section>
                         <div className=" bg-neutral-900 text-center mb-4 border-amber-50 border p-4 rounded">
                             <div className="flex flex-row items-center justify-center space-x-4 mt-2">
-                                <img src={user.photoURL} alt="User's Profile Photo" className="w-25 justify-self-center border-1 bg-gray-700" />
+                                <Image src={user.photoURL} alt="User's Profile Photo" className="w-25 justify-self-center border-1 bg-gray-700" />
                                 <p className="text-lg text-white mt-2 max-w-xs">Username: {user.displayName} </p>
                                 <p className="text-lg text-white mt-2 max-w-xs">Email: {user.email} </p>
                             </div>

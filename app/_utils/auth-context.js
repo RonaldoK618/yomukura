@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useState, useEffect } from "react";
-import { getAuth, onAuthStateChanged, signInWithPopup, GithubAuthProvider, signOut } from "firebase/auth";
+import { onAuthStateChanged, signInWithPopup, GithubAuthProvider, signOut } from "firebase/auth";
 import { auth } from "./firebase";
 import { redirect } from "next/navigation";
 

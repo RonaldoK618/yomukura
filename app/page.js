@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import Link from "next/link";
 import { useUserAuth } from "./_utils/auth-context";
 import { redirect } from 'next/navigation';
@@ -37,7 +37,7 @@ export default function LandingPage() {
                         <div>
                             <p className="text-center">
                                 Welcome, {user.displayName} ({user.email})
-                                <img src={user.photoURL} alt="User's Profile Photo" className="w-50 justify-self-center border-1 bg-gray-700" />
+                                <Image src={user.photoURL} alt="User's Profile Photo" className="w-50 justify-self-center border-1 bg-gray-700" />
                                 <Link href="./main-page" className="hover:text-blue-300">Check out YomuKura</Link>
                             </p>
                         </div>
