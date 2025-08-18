@@ -13,7 +13,17 @@ export default function Profile() {
                     <section>
                         <div className=" bg-neutral-900 text-center mb-4 border-amber-50 border p-4 rounded">
                             <div className="flex flex-row items-center justify-center space-x-4 mt-2">
-                                <Image src={user.photoURL} alt="User's Profile Photo" className="w-25 justify-self-center border-1 bg-gray-700" />
+                                <Image
+                                    src={user.photoURL}
+                                    alt={`${user.displayName || 'User'}'s profile`}
+                                    width={100}  // Required
+                                    height={100} // Required
+                                    className="rounded-full border border-gray-300 bg-gray-700 object-cover"
+                                    priority={true}
+                                    onError={(e) => {
+                                        e.currentTarget.src = '/default-avatar.png';
+                                    }}
+                                />
                                 <p className="text-lg text-white mt-2 max-w-xs">Username: {user.displayName} </p>
                                 <p className="text-lg text-white mt-2 max-w-xs">Email: {user.email} </p>
                             </div>

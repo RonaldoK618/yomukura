@@ -37,7 +37,17 @@ export default function LandingPage() {
                         <div>
                             <p className="text-center">
                                 Welcome, {user.displayName} ({user.email})
-                                <Image src={user.photoURL} alt="User's Profile Photo" className="w-50 justify-self-center border-1 bg-gray-700" />
+                                <Image
+                                    src={user.photoURL}
+                                    alt={`${user.displayName || 'User'}'s profile`}
+                                    width={100}  // Required
+                                    height={100} // Required
+                                    className="rounded-full border border-gray-300 bg-gray-700 object-cover"
+                                    priority={true}
+                                    onError={(e) => {
+                                        e.currentTarget.src = '/default-avatar.png';
+                                    }}
+                                />
                                 <Link href="./main-page" className="hover:text-blue-300">Check out YomuKura</Link>
                             </p>
                         </div>
