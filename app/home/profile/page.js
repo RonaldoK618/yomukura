@@ -16,8 +16,8 @@ export default function Profile() {
                                 <Image
                                     src={user.photoURL}
                                     alt={`${user.displayName || 'User'}'s profile`}
-                                    width={100}  // Required
-                                    height={100} // Required
+                                    width={100}
+                                    height={100}
                                     className="rounded-full border border-gray-300 bg-gray-700 object-cover"
                                     priority={true}
                                     onError={(e) => {

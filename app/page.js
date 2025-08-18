@@ -38,17 +38,17 @@ export default function LandingPage() {
                             <p className="text-center">
                                 Welcome, {user.displayName} ({user.email})
                                 <Image
-                                    src={user.photoURL}
+                                    src={user.avatar_url}
                                     alt={`${user.displayName || 'User'}'s profile`}
-                                    width={100}  // Required
-                                    height={100} // Required
+                                    width={100}
+                                    height={100}
                                     className="rounded-full border border-gray-300 bg-gray-700 object-cover"
                                     priority={true}
                                     onError={(e) => {
                                         e.currentTarget.src = '/default-avatar.png';
                                     }}
                                 />
-                                <Link href="./main-page" className="hover:text-blue-300">Check out YomuKura</Link>
+                                <Link href="./home" className="hover:text-blue-300">Check out YomuKura</Link>
                             </p>
                         </div>
                         <div className="text-center mb-4">
